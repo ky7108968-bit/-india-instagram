@@ -1,0 +1,9 @@
+INDIA INSTAGRAM - Combined setup package
+
+The Firebase config has been placed at android/app/google-services.json.
+Final Android package name: com.indiagram.app
+Firebase project: india-instagram-7be95
+
+IMPORTANT: The starter source ZIP does not contain a generated Android Gradle scaffold or lib/firebase_options.dart. On a computer with Flutter installed, run `flutter create --platforms=android,web --org com.indiagram .` from the project root (or create the Android/Web platforms with the required package identifier), then run `dart pub global activate flutterfire_cli` and `flutterfire configure --project=india-instagram-7be95`. Verify the generated Android applicationId is com.indiagram.app, then run `flutter pub get`. Build APK with `flutter build apk --release`; build web with `flutter build web`.
+
+The supplied google-services.json contains entries for two Android package names; the com.indiagram.app client is included.
