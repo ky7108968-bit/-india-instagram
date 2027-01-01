@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "665567308997",
+    "project_id": "india-instagram-7be95",
+    "storage_bucket": "india-instagram-7be95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665567308997:android:8f65ca72c5f6214f8594ac",
+        "android_client_info": {
+          "package_name": "com.india.instagram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1PJHPKLx7mV-RvMUuds4GC0xDoP6P4iQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665567308997:android:9fdc9d109d2a415f8594ac",
+        "android_client_info": {
+          "package_name": "com.indiagram.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1PJHPKLx7mV-RvMUuds4GC0xDoP6P4iQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
